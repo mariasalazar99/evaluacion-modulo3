@@ -1,0 +1,53 @@
+.header {
+    &__navbar {
+        padding: 1rem 0;
+    }
+
+    &__brand {
+        font-size: 1.5rem;
+        font-weight: 700;
+        text-decoration: none;
+    }
+
+    &__menu {
+        gap: 1rem;
+    }
+
+    &__link {
+        color: #212529;
+        text-decoration: none;
+        transition: color 0.3s ease;
+
+        &:hover {
+            color: #198754;
+        }
+
+        &--active {
+            font-weight: 600;
+            color: #198754;
+        }
+    }
+
+    &__actions {
+        display: flex;
+        align-items: center;
+    }
+
+    &__login {
+        text-decoration: none;
+        color: #212529;
+    }
+
+    &__signup {
+        padding: 0.6rem 1.3rem;
+        border-radius: 999px;
+        background: #198754;
+        color: white;
+        text-decoration: none;
+        transition: background-color 0.3s ease;
+
+        &:hover {
+            background: #157347;
+        }
+    }
+}

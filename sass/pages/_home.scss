@@ -1,0 +1,143 @@
+@use "../abstracts/variables" as *;
+
+.hero {
+    padding: 6rem 0;
+    text-align: center;
+
+    &__badge {
+        display: inline-block;
+        padding: .6rem 1.2rem;
+        border-radius: 999px;
+        font-size: .9rem;
+        font-weight: 600;
+        margin-bottom: 1.5rem;
+        background: #36d389;
+        color: #00714D;
+        text-transform: uppercase;
+    }
+
+    &__title {
+        max-width: 700px;
+        margin: 0 auto 1.5rem;
+        font-size: clamp(2.2rem, 3vw, 4.2rem);
+        font-weight: 700;
+        line-height: 1.2;
+    }
+
+    &__highlight {
+        color: #198754;
+    }
+
+    &__description {
+        max-width: 650px;
+        margin: 0 auto 2rem;
+        font-size: 1.1rem;
+        line-height: 1.8;
+        color: #6c757d;
+    }
+
+    &__actions {
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+
+    &__button {
+        padding: .9rem 1.8rem;
+        border-radius: 50px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: .3s;
+
+        &--primary {
+            background: #212529;
+            color: white;
+
+            &:hover {
+                background: #000;
+            }
+        }
+
+        &--secondary {
+            background: transparent;
+            border: 1px solid #212529;
+
+            &:hover {
+                background: #212529;
+                color: white;
+            }
+        }
+    }
+}
+
+.benefits {
+    padding: 6rem 0;
+
+    &__title {
+        font-size: clamp(2rem, 4vw, 3rem);
+        font-weight: 700;
+        color: $text-color;
+
+        margin-bottom: 3rem;
+    }
+}
+
+.brands {
+    padding: 5rem 0;
+
+    &__title {
+        text-align: center;
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: $text-muted;
+        margin-bottom: 2.5rem;
+    }
+
+    &__list {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 3rem;
+
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    &__item {
+        font-size: 1.35rem;
+        font-weight: 700;
+        letter-spacing: .5px;
+
+        &:hover {
+            color: $green-dark;
+        }
+    }
+}
+
+.plans {
+    padding: 6rem 0;
+
+    &__title {
+        text-align: center;
+        font-size: clamp(2.2rem, 4vw, 3rem);
+        font-weight: 700;
+        color: $text-color;
+
+        margin-bottom: .75rem;
+    }
+
+    &__subtitle {
+        text-align: center;
+        font-size: 1.1rem;
+        color: $text-muted;
+
+        margin-bottom: 4rem;
+    }
+
+    &__cards {
+        justify-content: center;
+    }
+}

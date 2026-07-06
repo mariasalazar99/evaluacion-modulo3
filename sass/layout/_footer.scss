@@ -1,0 +1,102 @@
+.footer {
+  background-color: #fff;
+  border-top: 1px solid #e9ecef;
+  padding-top: 3rem;
+  padding-bottom: 2rem;
+
+  &__container {
+    max-width: 1100px;
+  }
+
+  &__brand {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 0.25rem;
+  }
+
+  &__text {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin-bottom: 1.25rem;
+    line-height: 1.4;
+  }
+
+  &__social {
+    display: flex;
+    gap: 0.6rem;
+  }
+
+  &__icon {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+
+    color: #6c757d;
+    font-size: 0.95rem;
+
+    transition: all 0.2s ease;
+
+    &:hover {
+      border-color: #16a34a;
+      color: #16a34a;
+      transform: translateY(-2px);
+    }
+  }
+
+  &__column {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__heading {
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: none;
+    color: #16a34a; // verde del prototipo
+    margin-bottom: 0.9rem;
+  }
+
+  &__nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+
+  &__link {
+    font-size: 0.85rem;
+    color: #6c757d;
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: #16a34a;
+    }
+  }
+
+  &__divider {
+    border: none;
+    border-top: 1px solid #e9ecef;
+    margin: 1.5rem 0;
+  }
+
+  &__bottom {
+    font-size: 0.8rem;
+    color: #6c757d;
+  }
+
+  &__copyright {
+    margin: 0;
+  }
+}
